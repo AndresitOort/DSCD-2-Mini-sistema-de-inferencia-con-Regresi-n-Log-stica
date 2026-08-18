@@ -1,0 +1,8 @@
+
+Las probabilidades retornadas son producto de la optimización de la función sigmoide que modela 
+la regresión logística. Es decir, con los datos de entrenamiento se optimizan los coeficientes 
+del modelo, lo que nos permite tener una función de probabilidad P que nos dirá cual es la 
+probabilidad de obtener un 'yes' o un 'no' de acuerdo con todos los parámetros que le pasemos por
+el frontend. A cada entrada se le asigna una probabilidad de que el cliente contrate el servicio
+y, de acuerdo al umbral que difenrencia un 'yes' de un 'no', se puede calcular la probabilidad del 
+evento opuesto de acuerdo a P('yes') + P('no') = 1.

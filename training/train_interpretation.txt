@@ -1,0 +1,20 @@
+
+Las métricas obtenidas por el modelo nos dicen lo siguiente:
+
+ - Al momento de predecir que el cliente no va a contratar el servicio, el modelo logra predecir en el 92%
+ de los casos pero únicamente acierta en el 62% de ellos, por lo que ha de haber una cantidad considerable
+ de falsos negativos que afecte en su rendimiento.
+
+ - Ahora, al predecir si un cliente va a contratar el servicio, el modelo es capaz de precedir correctamente 
+ sólo el 16% de los eventos. Sin embargo, el modelo logra atrapar el 57% de los eventos donde sí contrata. 
+ Esto se debe al desbalance que hay entre los conjuntos de datos, pues el modelo intenta atrapar la mayor 
+ cantidad de verdaderos positivos etiquetando consigo una gran cantidad de falsos positivos. 
+
+ - Ha de mencionarse que el desbalance entre la cantidad de datos del support para cada categoría afecta
+ la confiabilidad del modelo al no lograrse distinguir de manera efectiva el evento 1 tal y como sí lo es 
+ el evento 0. Esta desconfiabilidad del modelo se refleja en el f1-score.
+
+ - Por último, el accuracy del modelo nos dice que no es bueno el rendimiento que se obtiene al distinguir
+ quienes contratan el servicio y quienes no, pues observemos que simplemente asignar a todos los datos
+ la clase mayoritaria, obtenemos un accuracy mayor de 801/(801+104) ~ 0.88 = 88%. Esto nos dice que el
+ modelo no es nada satisfactorio. 
